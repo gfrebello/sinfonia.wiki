@@ -51,13 +51,13 @@ On `orchestrator/orchestrator.py`:
 	
 On `backChain/config.py`:
 
-    RPC_IP = '<your_controller_ip'>
+    RPC_IP = '<controller_ip>'
     RPC_PORT = 2346
 
 Then, put the orchestrator file inside the node controller and run it in a Python console:
 
     scp orchestrator.py root@<controller IP>:~/
-	ssh root@<controller IP>
+	ssh root@<controller_IP>
 	screen python
 	>>> from orchestrator import *
 	>>> main()
