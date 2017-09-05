@@ -56,7 +56,7 @@ On `backChain/config.py`:
 
 Then, put the orchestrator file inside the node controller and run it in a Python console:
 
-    scp orchestrator.py root@<controller IP>:~/
+    scp orchestrator/orchestrator.py root@<controller IP>:~/
 	ssh root@<controller_IP>
 	screen python
 	>>> from orchestrator import *
