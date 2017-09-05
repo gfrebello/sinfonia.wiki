@@ -3,7 +3,7 @@ SINFONIA (**S**ecure v**I**rtual **N**etwork **F**unction **O**rchestrator for *
 * **Orchestration Module**, responsible for handling requests coming from the Display Module 
 * **Blockchain Module**, responsible for mediating and logging the exectution of write requests on the platform
 
-
+![SINFONIA Architecture](https://www.gta.ufrj.br/sinfonia/assets/img/arquitetura-sinfonia.png)
 
 The **Display Module** is made by four submodules. The first is a user-friendly web interface which allows a tenant to monitor and modify their hired NFV and SFC services. The second, an access-control manager that applies SLA policies and restrict user access to their respective services. The third is an orchestration client which communicates with the Orchestration Module in order to issue read requests. Lastly, there is a blockchain client used for communication with the Blockchain Module in order to issue write requests on the platform. Through the Display Module, a tenant can graphically and intuitively create VNFs, SFCs, classifiers and networks. Communication of the client components is done through TLS-protected remote procedure calls (RPC).
 
