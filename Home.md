@@ -1,5 +1,3 @@
-Welcome to the SINFONIA wiki!
-
 SINFONIA (**S**ecure v**I**rtual **N**etwork **F**unction **O**rchestrator for **N**on-repudiation, **I**ntegrity, and **A**uditability) is a tool to ensure audibility of the functionalities of a multi-tenant platform for orchestrating virtual network functions and to simplify the process of building Service Function Chains in the cloud. It is designed to be used in a distributed scenario where different components of the architecture run on different hosts. To achieve this, the tool is built on top of a modular architeture with three main components: 
 * **Display Module**, responsible for the interface between tenants and the back-end functionalities
 * **Orchestration Module**, responsible for handling requests coming from the Display Module 
